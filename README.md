@@ -1,5 +1,7 @@
 # BiospexLabelReconcile
 
+> **Archived.** This Python 3.10 function has been replaced by [BiospexReconcile312](https://github.com/AustinMastLab/BiospexReconcile312), which handles all label reconciliation. Nothing triggers the deployed `BiospexLabelReconcile` function any longer. This repository is kept for reference only.
+
 ## Purpose
 Reconciles Zooniverse classification data into a single consensus record for each subject. It uses a custom reconciliation engine written in Python to process complex transcriptions.
 
